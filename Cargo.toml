@@ -1,0 +1,14 @@
+[package]
+name = "sync-desk"
+default-run = "sync-desk"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+rune = { git = "https://github.com/anomalyco/rune", rev = "3c76441d696fe65c5c92b9a8dbdfbb5045c83730", features = ["dbus"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.dev]
+debug = 0

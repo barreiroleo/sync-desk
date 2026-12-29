@@ -1,0 +1,14 @@
+contact 90.1171875 97.19140625
+90 90 pen   Δx +0.1 px   Δy +7.2 px   Presión 0.048
+contact 2210.04296875 96.5234375
+2214 90 pen   Δx -4.0 px   Δy +6.5 px   Presión 0.041
+contact 92.515625 1352.67578125
+90 1350 pen   Δx +2.5 px   Δy +2.7 px   Presión 0.044
+contact 1152.78125 723.1328125
+1152.0 720.0 pen   Δx +0.8 px   Δy +3.1 px   Presión 0.042
+contact 2212.203125 1348.80859375
+2214 1350 pen   Δx -1.8 px   Δy -1.2 px   Presión 0.046
+contact 2211.96484375 1348.80859375
+2214 1350 pen   Δx -2.0 px   Δy -1.2 px   Presión 0.041
+contact 1150.98046875 724.19921875
+1152.0 720.0 pen   Δx -1.0 px   Δy +4.2 px   Presión 0.041

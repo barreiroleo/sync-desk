@@ -1,0 +1,42 @@
+down 431067551 1 pen
+up 431067628 1 pen
+click 1
+down 431076954 1 pen
+up 431077055 1 pen
+click 2
+down 431077185 1 pen
+down 431077185 1 pen
+up 431077235 1 pen
+click 3
+down 431077724 1 pen
+up 431077751 1 pen
+click 4
+down 431077944 1 pen
+down 431077944 1 pen
+up 431077974 1 pen
+click 5
+down 431078462 1 pen
+up 431078495 1 pen
+click 6
+down 431078673 1 pen
+up 431078701 1 pen
+click 7
+down 431079066 2 pen
+down 431079394 1 pen
+up 431079458 1 pen
+click 8
+down 431079681 1 pen
+up 431079763 1 pen
+click 9
+down 431079925 1 pen
+down 431079925 1 pen
+up 431079952 1 pen
+click 10
+down 431080146 1 pen
+down 431080146 1 pen
+up 431080154 1 pen
+click 11
+down 431080335 1 pen
+up 431080346 1 pen
+click 12
+up 431080439 2 pen

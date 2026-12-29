@@ -1,0 +1,6 @@
+58 muestras     Presión  0.000 … 0.426     Tilt X  0.000 … 0.182     Tilt Y  0.000 … 0.000
+99 muestras     Presión  0.000 … 0.344     Tilt X  -0.477 … 0.477     Tilt Y  -0.227 … 0.136
+142 muestras     Presión  0.000 … 0.403     Tilt X  -0.477 … 0.568     Tilt Y  -0.273 … 0.182
+94 muestras     Presión  0.000 … 0.355     Tilt X  -0.023 … 0.250     Tilt Y  -0.409 … 0.455
+115 muestras     Presión  0.000 … 0.397     Tilt X  -0.114 … 0.273     Tilt Y  -0.432 … 0.477
+316 muestras     Presión  0.000 … 0.418     Tilt X  -0.114 … 0.136     Tilt Y  -0.432 … 0.637

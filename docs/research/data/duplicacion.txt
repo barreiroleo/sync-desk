@@ -1,0 +1,34 @@
+contact 93.1953125 81.05859375
+90 90 pen   Δx +3.2 px   Δy -8.9 px   Presión 0.043
+contact 90.26171875 84.79296875
+90 90 pen   Δx +0.3 px   Δy -5.2 px   Presión 0.050
+contact 92.52734375 83.59375
+90 90 pen   Δx +2.5 px   Δy -6.4 px   Presión 0.049
+contact 1279.1328125 644.07421875
+1280.0 720.0 pen   Δx -0.9 px   Δy -75.9 px   Presión 0.042
+contact 95.0625 1215.22265625
+90 1350 pen   Δx +5.1 px   Δy -134.8 px   Presión 0.041
+contact 2464.8046875 1215.0859375
+2470 1350 pen   Δx -5.2 px   Δy -134.9 px   Presión 0.041
+contact 1283.80078125 645.0078125
+1280.0 720.0 pen   Δx +3.8 px   Δy -75.0 px   Presión 0.041
+contact 87.99609375 91.3984375
+90 90 pen   Δx -2.0 px   Δy +1.4 px   Presión 0.043
+contact 2466.671875 87.84375
+2470 90 pen   Δx -3.3 px   Δy -2.2 px   Presión 0.045
+contact 1277.93359375 725.7109375
+1280.0 720.0 pen   Δx -2.1 px   Δy +5.7 px   Presión 0.041
+contact 90.796875 1352.91015625
+90 1350 pen   Δx +0.8 px   Δy +2.9 px   Presión 0.041
+contact 2461.0703125 1349.80078125
+2470 1350 pen   Δx -8.9 px   Δy -0.2 px   Presión 0.041
+contact 93.4609375 1352.76171875
+90 1350 pen   Δx +3.5 px   Δy +2.8 px   Presión 0.043
+contact 2469.47265625 1358.39453125
+2470 1350 pen   Δx -0.5 px   Δy +8.4 px   Presión 0.054
+contact 1275.53515625 722.6015625
+1280.0 720.0 pen   Δx -4.5 px   Δy +2.6 px   Presión 0.044
+contact 2468.26953125 93.47265625
+2470 90 pen   Δx -1.7 px   Δy +3.5 px   Presión 0.042
+contact 93.328125 85.91796875
+90 90 pen   Δx +3.3 px   Δy -4.1 px   Presión 0.046
